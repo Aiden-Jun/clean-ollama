@@ -364,3 +364,21 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/jetbrains,pycharm,python
+
+# Secrets and machine-local files
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+.dev.vars
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+.DS_Store
+.vscode/
+.claude/settings.local.json
+.venv/
+node_modules/
+*.sqlite3
